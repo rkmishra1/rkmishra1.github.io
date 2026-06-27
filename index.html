@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name — Academic Portfolio</title>
+    <meta name="description" content="Personal academic portfolio — Research, Publications, Teaching, and more.">
+    <meta property="og:title" content="Your Name — Academic Portfolio">
+    <meta property="og:description" content="Personal academic portfolio — Research, Publications, Teaching, and more.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Floating Gradient Orbs -->
+    <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-3" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="/" class="nav-logo" id="nav-logo">
+                <span class="logo-text">YN</span>
+                <span class="logo-full">Your Name</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+                <a href="/" class="nav-link active">Home</a>
+                <a href="cv.html" class="nav-link">CV</a>
+
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                        Research <svg class="chevron" width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                    </button>
+                    <div class="dropdown-menu" role="menu">
+                        <a href="publications.html" class="dropdown-item" role="menuitem">Publications</a>
+                        <a href="research-interests.html" class="dropdown-item" role="menuitem">Research Interests</a>
+                        <a href="projects.html" class="dropdown-item" role="menuitem">Projects</a>
+                    </div>
+                </div>
+
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                        Teaching <svg class="chevron" width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                    </button>
+                    <div class="dropdown-menu" role="menu">
+                        <a href="workshops.html" class="dropdown-item" role="menuitem">Workshops</a>
+                        <a href="courses.html" class="dropdown-item" role="menuitem">Courses</a>
+                        <a href="lecture-notes.html" class="dropdown-item" role="menuitem">Lecture Notes</a>
+                    </div>
+                </div>
+
+                <a href="talks.html" class="nav-link">Talks</a>
+
+                <div class="nav-dropdown">
+                    <button class="nav-link dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+                        Library <svg class="chevron" width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+                    </button>
+                    <div class="dropdown-menu" role="menu">
+                        <a href="notes.html" class="dropdown-item" role="menuitem">Lecture Notes</a>
+                        <a href="books.html" class="dropdown-item" role="menuitem">Books</a>
+                        <a href="videos.html" class="dropdown-item" role="menuitem">Video Lectures</a>
+                    </div>
+                </div>
+
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <nav class="mobile-nav-content" aria-label="Mobile navigation">
+            <a href="/" class="mobile-nav-link active">Home</a>
+            <a href="cv.html" class="mobile-nav-link">CV</a>
+            <div class="mobile-nav-group">
+                <button class="mobile-nav-link mobile-dropdown-toggle">Research <svg class="chevron" width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+                <div class="mobile-dropdown-items">
+                    <a href="publications.html" class="mobile-sub-link">Publications</a>
+                    <a href="research-interests.html" class="mobile-sub-link">Research Interests</a>
+                    <a href="projects.html" class="mobile-sub-link">Projects</a>
+                </div>
+            </div>
+            <div class="mobile-nav-group">
+                <button class="mobile-nav-link mobile-dropdown-toggle">Teaching <svg class="chevron" width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+                <div class="mobile-dropdown-items">
+                    <a href="workshops.html" class="mobile-sub-link">Workshops</a>
+                    <a href="courses.html" class="mobile-sub-link">Courses</a>
+                    <a href="lecture-notes.html" class="mobile-sub-link">Lecture Notes</a>
+                </div>
+            </div>
+            <a href="talks.html" class="mobile-nav-link">Talks</a>
+            <div class="mobile-nav-group">
+                <button class="mobile-nav-link mobile-dropdown-toggle">Library <svg class="chevron" width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></button>
+                <div class="mobile-dropdown-items">
+                    <a href="notes.html" class="mobile-sub-link">Lecture Notes</a>
+                    <a href="books.html" class="mobile-sub-link">Books</a>
+                    <a href="videos.html" class="mobile-sub-link">Video Lectures</a>
+                </div>
+            </div>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero / Profile Section -->
+        <section class="hero-section" id="hero">
+            <div class="container">
+                <div class="profile-card">
+                    <div class="profile-grid">
+                        <!-- Left: Info -->
+                        <div class="profile-info">
+                            <div class="profile-header">
+                                <h1 class="profile-name">Your Name</h1>
+                                <div class="social-links">
+                                    <a href="mailto:your.email@example.com" class="social-link" aria-label="Email" title="Email">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+                                    </a>
+                                    <a href="https://linkedin.com/in/yourprofile" class="social-link" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                                    </a>
+                                    <a href="https://twitter.com/yourhandle" class="social-link" aria-label="Twitter / X" title="Twitter / X" target="_blank" rel="noopener">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                                    </a>
+                                    <a href="https://github.com/yourhandle" class="social-link" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="info-sections">
+                                <div class="info-block">
+                                    <h2 class="info-label">Affiliations</h2>
+                                    <p class="info-text">
+                                        Graduate Student, Department of Computer Science,<br>
+                                        <em>Your University</em>, City, Country.
+                                    </p>
+                                </div>
+
+                                <div class="info-block">
+                                    <h2 class="info-label">Education</h2>
+                                    <p class="info-text">
+                                        M.S. in Computer Science from <em>Your University</em><br>
+                                        B.Tech in Computer Science from <em>Your College</em>
+                                    </p>
+                                </div>
+
+                                <div class="info-block">
+                                    <h2 class="info-label">Contact</h2>
+                                    <p class="info-text">
+                                        Email: <a href="mailto:your.email@example.com" class="text-link">your.email@example.com</a><br>
+                                        University Email: <a href="mailto:your.name@university.edu" class="text-link">your.name@university.edu</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: Photo + Research Profiles -->
+                        <div class="profile-photo-section">
+                            <div class="profile-photo-wrapper">
+                                <div class="profile-photo-placeholder" id="profile-photo">
+                                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                        <circle cx="12" cy="7" r="4"/>
+                                    </svg>
+                                    <span class="photo-label">Your Photo</span>
+                                </div>
+                            </div>
+                            <div class="research-profiles">
+                                <p class="profiles-label">Research Profiles</p>
+                                <div class="profile-links-row">
+                                    <a href="#" class="profile-chip" target="_blank" rel="noopener">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7.07 7.07 0 0 1-4.95-2.05L2.05 16.95a7 7 0 0 1 0-9.9l1.41-1.41a7 7 0 0 1 9.9 0l1.41 1.41-1.41 1.41-1.41-1.41a5 5 0 0 0-7.07 0L3.46 8.46a5 5 0 0 0 0 7.07l5 5a5 5 0 0 0 7.07 0l1.41-1.41 1.41 1.41-1.41 1.41A7.07 7.07 0 0 1 12 24z"/><path d="M12 17.66l-1.41-1.41 8.49-8.49a5 5 0 0 0-7.07-7.07l-8.49 8.49-1.41-1.41 8.49-8.49a7 7 0 0 1 9.9 9.9z"/></svg>
+                                        Google Scholar
+                                    </a>
+                                    <a href="#" class="profile-chip" target="_blank" rel="noopener">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+                                        ResearchGate
+                                    </a>
+                                    <a href="#" class="profile-chip" target="_blank" rel="noopener">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                        GitHub
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Highlights Section -->
+        <section class="highlights-section" id="highlights">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">01</span>
+                    About Me
+                </h2>
+                <div class="about-content">
+                    <p class="about-text">
+                        I am a passionate researcher and student interested in the intersection of 
+                        <strong>Machine Learning</strong>, <strong>Data Science</strong>, and <strong>Applied Mathematics</strong>. 
+                        My work focuses on developing novel methods for predictive modeling, time-series analysis, 
+                        and statistical inference with applications in healthcare and public policy.
+                    </p>
+                    <p class="about-text">
+                        I am actively seeking opportunities to collaborate on impactful research projects 
+                        and contribute to the growing body of knowledge in AI and data-driven decision making.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Interests Cards -->
+        <section class="interests-section" id="interests">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">02</span>
+                    Research Interests
+                </h2>
+                <div class="interests-grid">
+                    <div class="interest-card">
+                        <div class="card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Machine Learning</h3>
+                        <p class="card-desc">Deep learning architectures, ensemble methods, and transfer learning for structured and unstructured data.</p>
+                    </div>
+                    <div class="interest-card">
+                        <div class="card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M3 3v18h18"/><path d="M7 16l4-8 4 4 4-12"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Time Series Analysis</h3>
+                        <p class="card-desc">Forecasting, anomaly detection, and temporal pattern recognition in epidemiological and financial data.</p>
+                    </div>
+                    <div class="interest-card">
+                        <div class="card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Statistical Inference</h3>
+                        <p class="card-desc">Bayesian methods, hypothesis testing, and causal inference for robust scientific conclusions.</p>
+                    </div>
+                    <div class="interest-card">
+                        <div class="card-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 012-3.95A12.88 12.88 0 0122 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 01-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">AI in Healthcare</h3>
+                        <p class="card-desc">Applying AI techniques for disease prediction, medical imaging analysis, and health informatics.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent News / Updates Section -->
+        <section class="news-section" id="news">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">03</span>
+                    Recent Updates
+                </h2>
+                <div class="news-timeline">
+                    <div class="news-item">
+                        <div class="news-date">Jun 2026</div>
+                        <div class="news-content">
+                            <span class="news-badge badge-paper">Paper</span>
+                            <p>New paper accepted at <strong>NeurIPS 2026</strong> — "Title of Your Research Paper"</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-date">Apr 2026</div>
+                        <div class="news-content">
+                            <span class="news-badge badge-talk">Talk</span>
+                            <p>Invited talk at <strong>International Conference on AI</strong>, City, Country</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-date">Jan 2026</div>
+                        <div class="news-content">
+                            <span class="news-badge badge-award">Award</span>
+                            <p>Received the <strong>Best Student Paper Award</strong> at XYZ Conference</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-date">Dec 2025</div>
+                        <div class="news-content">
+                            <span class="news-badge badge-project">Project</span>
+                            <p>Released open-source library for <strong>time-series forecasting</strong> on GitHub</p>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-date">Sep 2025</div>
+                        <div class="news-content">
+                            <span class="news-badge badge-paper">Paper</span>
+                            <p>Paper published in <strong>Nature Machine Intelligence</strong> — "Another Paper Title"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="section-number">04</span>
+                    Gallery
+                </h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                            <span>Conference Photo 1</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                            <span>Research Lab</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                            <span>Workshop Event</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+                            </svg>
+                            <span>Team Photo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p class="footer-copyright">&copy; 2026 Your Name. All rights reserved.</p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="mailto:your.email@example.com" class="footer-social-link" aria-label="Email">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/yourprofile" class="footer-social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://twitter.com/yourhandle" class="footer-social-link" aria-label="Twitter / X" target="_blank" rel="noopener">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
